@@ -425,7 +425,7 @@
     "top_level_sheets": [
       {
         "filename": "PCB_Sensor AetherSwissKite.kicad_sch",
-        "name": "Racine",
+        "name": "PCB_signal",
         "uuid": "38ce9290-46ce-40d4-92e9-66170b9ea568"
       }
     ],
@@ -435,7 +435,23 @@
   "sheets": [
     [
       "38ce9290-46ce-40d4-92e9-66170b9ea568",
-      "Racine"
+      "PCB_signal"
+    ],
+    [
+      "c9e59096-1109-4517-9109-bf9c9eec6e1a",
+      "CAN"
+    ],
+    [
+      "090440f9-1cd4-402a-b281-b9426e46a5ca",
+      "Power"
+    ],
+    [
+      "84c3bfc4-d0af-4b66-aa34-02a058a7dd64",
+      "ESP32"
+    ],
+    [
+      "47715e77-c806-45e3-b5a3-202e49ca2ad0",
+      "Sensors"
     ]
   ],
   "text_variables": {},
