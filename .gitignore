@@ -1,0 +1,13 @@
+# KiCad - fichiers inutiles
+.history/
+_restore_backup*/
+*-backups/
+*.lck
+*.kicad_prl
+fp-info-cache
+_autosave-*
+*.bak
+
+# Windows
+Thumbs.db
+desktop.ini
