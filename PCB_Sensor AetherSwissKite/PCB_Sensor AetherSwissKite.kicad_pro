@@ -429,7 +429,7 @@
         "uuid": "38ce9290-46ce-40d4-92e9-66170b9ea568"
       }
     ],
-    "used_designators": "#PWR27,#PWR33-38,#PWR58-65,#PWR73-77,IC1,CANH_brut1,J1-11,C1-4,CANL_brut1,Switch1,CANH_filt1,CANL_filter1,L1,R1-2,U3,U8,Shield1,12V1,TP5V_filt1,5V_Nfilt1,D1,FL1",
+    "used_designators": "#PWR1-56,#PWR58-65,#PWR73-77,IC1,CANH_brut1,J1-12,C1-14,CANL_brut1,F1,CANH_filt1,Switch1,CANL_filter1,L1,R1-25,U2-3,U8,Shield1,12V1,TP5V_filt1,5V_Nfilt1,D1-2,FL1,Q1-3,SW1-3,TP1-7",
     "variants": []
   },
   "sheets": [

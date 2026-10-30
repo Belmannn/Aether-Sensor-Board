@@ -5,6 +5,16 @@
 	(uuid "38ce9290-46ce-40d4-92e9-66170b9ea568")
 	(paper "A4")
 	(lib_symbols)
+	(text "A faire : POWER, Empreintes, Mounting points"
+		(exclude_from_sim no)
+		(at 115.824 131.064 0)
+		(effects
+			(font
+				(size 3.81 3.81)
+			)
+		)
+		(uuid "5fa49293-fda1-4426-ad26-d7a5424cfd69")
+	)
 	(sheet
 		(at 101.6 71.12)
 		(size 64.77 35.56)

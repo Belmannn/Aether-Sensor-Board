@@ -2416,7 +2416,7 @@
 		(uuid "5c6b4ce8-b565-438c-ad6e-22caca3518ec")
 	)
 	(rectangle
-		(start 184.15 36.83)
+		(start 178.562 36.83)
 		(end 264.16 71.12)
 		(stroke
 			(width 0)
@@ -2560,7 +2560,7 @@
 	)
 	(wire
 		(pts
-			(xy 234.95 62.23) (xy 238.76 62.23)
+			(xy 234.95 62.23) (xy 240.03 62.23)
 		)
 		(stroke
 			(width 0)
@@ -2607,6 +2607,16 @@
 			(type default)
 		)
 		(uuid "24ea0218-da7b-41a3-91f5-0905b2fb8518")
+	)
+	(wire
+		(pts
+			(xy 194.31 50.8) (xy 196.85 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "250fe6e3-2d70-4987-bdb6-7d38f9cc9754")
 	)
 	(wire
 		(pts
@@ -2690,16 +2700,6 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 50.8) (xy 196.85 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5bcb4664-cac6-44e1-b3e3-0420e29bb5a1")
-	)
-	(wire
-		(pts
 			(xy 66.04 48.26) (xy 77.47 48.26)
 		)
 		(stroke
@@ -2780,7 +2780,7 @@
 	)
 	(wire
 		(pts
-			(xy 248.92 54.61) (xy 251.46 54.61)
+			(xy 248.92 54.61) (xy 256.54 54.61)
 		)
 		(stroke
 			(width 0)
@@ -2807,6 +2807,16 @@
 			(type default)
 		)
 		(uuid "940716f8-f285-45dd-8e87-ad800c632978")
+	)
+	(wire
+		(pts
+			(xy 194.31 48.26) (xy 196.85 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9c013558-ebce-4273-8a9a-28939bfcccd3")
 	)
 	(wire
 		(pts
@@ -3010,16 +3020,6 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 48.26) (xy 196.85 48.26)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f77a6a72-dd99-4531-961d-acbbcb310f68")
-	)
-	(wire
-		(pts
 			(xy 156.21 48.26) (xy 156.21 53.34)
 		)
 		(stroke
@@ -3048,26 +3048,6 @@
 		)
 		(uuid "5971362c-f996-4048-b7d1-e96fd12f35bc")
 	)
-	(label "UART_TX"
-		(at 194.31 50.8 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "bba737ec-5a4e-44d7-99bb-fc1a39651b36")
-	)
-	(label "Standby"
-		(at 194.31 48.26 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "c9531eb8-0028-4292-851b-d899c6441678")
-	)
 	(label "CAN+"
 		(at 114.3 48.26 0)
 		(effects
@@ -3078,15 +3058,77 @@
 		)
 		(uuid "e05e7483-e80e-4255-8bec-24a400eb1f9c")
 	)
-	(label "UART_RX"
-		(at 238.76 62.23 0)
+	(global_label "CAN_TX"
+		(shape input)
+		(at 194.31 50.8 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right)
 		)
-		(uuid "e6719b62-1bc1-45ab-9ee4-59b5e8eb2372")
+		(uuid "82743340-d6bf-4dd7-b589-3cee26fc592b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 184.491 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "CAN_STBY"
+		(shape input)
+		(at 194.31 48.26 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "a6bbde80-e002-4ee6-839b-2551a7e46ff8")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 182.1324 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "CAN_RX"
+		(shape input)
+		(at 240.03 62.23 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "bcdc466d-6e25-4337-8724-8e385016612b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 250.1514 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 	)
 	(symbol
 		(lib_id "SamacSys_Parts:DS04-254-2-01BK-SMT-TR")
@@ -3270,7 +3312,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 251.46 54.61 0)
+		(at 256.54 54.61 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3280,7 +3322,7 @@
 		(dnp no)
 		(uuid "0b1fef82-345c-43ea-8918-ea3dc439cbb4")
 		(property "Reference" "#PWR065"
-			(at 251.46 60.96 0)
+			(at 256.54 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3291,7 +3333,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 251.46 58.674 0)
+			(at 256.54 58.674 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3301,7 +3343,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 251.46 54.61 0)
+			(at 256.54 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3312,7 +3354,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 251.46 54.61 0)
+			(at 256.54 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3323,7 +3365,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 251.46 54.61 0)
+			(at 256.54 54.61 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4514,7 +4556,7 @@
 				)
 			)
 		)
-		(property "Value" "+3.3V"
+		(property "Value" "+3V3"
 			(at 261.112 46.736 0)
 			(show_name no)
 			(do_not_autoplace no)
