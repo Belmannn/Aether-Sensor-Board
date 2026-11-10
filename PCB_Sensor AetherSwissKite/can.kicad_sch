@@ -2821,6 +2821,16 @@
 	)
 	(wire
 		(pts
+			(xy 48.26 24.13) (xy 48.26 31.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "28d5958f-c41c-4719-9dca-459eaf74ecff")
+	)
+	(wire
+		(pts
 			(xy 46.99 58.42) (xy 66.04 58.42)
 		)
 		(stroke
@@ -3168,16 +3178,6 @@
 			(type default)
 		)
 		(uuid "cd35392d-b0a5-46ed-a31c-dad444077557")
-	)
-	(wire
-		(pts
-			(xy 48.26 30.48) (xy 48.26 31.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cff6c920-8e0b-4eb5-8728-20336eeae7ec")
 	)
 	(wire
 		(pts
@@ -3942,7 +3942,7 @@
 	)
 	(symbol
 		(lib_id "power:+12V")
-		(at 48.26 30.48 0)
+		(at 48.26 24.13 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3953,7 +3953,7 @@
 		(fields_autoplaced yes)
 		(uuid "3d85d1d8-aa48-47ab-8ec5-ab594bc45bf7")
 		(property "Reference" "#PWR058"
-			(at 48.26 34.29 0)
+			(at 48.26 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3964,7 +3964,7 @@
 			)
 		)
 		(property "Value" "+12V"
-			(at 48.26 25.4 0)
+			(at 48.26 19.05 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3974,7 +3974,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 48.26 30.48 0)
+			(at 48.26 24.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3985,7 +3985,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 48.26 30.48 0)
+			(at 48.26 24.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3996,7 +3996,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+12V\""
-			(at 48.26 30.48 0)
+			(at 48.26 24.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
