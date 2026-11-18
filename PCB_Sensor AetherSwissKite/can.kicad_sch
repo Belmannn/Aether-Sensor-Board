@@ -5,59 +5,37 @@
 	(uuid "4cb8f378-fc55-4d91-a37e-18015ffe6bba")
 	(paper "A4")
 	(lib_symbols
-		(symbol "B5B-XH-AM_LF__SN_:B5B-XH-AM_LF__SN_"
+		(symbol "Connector:Conn_01x05_Socket"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "J"
-				(at 16.51 7.62 0)
+				(at 0 7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left top)
 				)
 			)
-			(property "Value" "B5B-XH-AM_LF__SN_"
-				(at 16.51 5.08 0)
+			(property "Value" "Conn_01x05_Socket"
+				(at 0 -7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left top)
 				)
 			)
-			(property "Footprint" "B5BXHAMLFSN"
-				(at 16.51 -94.92 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Datasheet" "http://www.jst-mfg.com/product/pdf/eng/eXH.pdf"
-				(at 16.51 -194.92 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Description" "Conn Shrouded Header (4 Sides) HDR 5 POS 2.5mm Solder ST Top Entry Thru-Hole Box"
+			(property "Footprint" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -68,8 +46,8 @@
 					)
 				)
 			)
-			(property "Height" "7"
-				(at 16.51 -394.92 0)
+			(property "Datasheet" ""
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -77,11 +55,10 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left top)
 				)
 			)
-			(property "Manufacturer_Name" "JST (JAPAN SOLDERLESS TERMINALS)"
-				(at 16.51 -494.92 0)
+			(property "Description" "Generic connector, single row, 01x05, script generated"
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -89,11 +66,20 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left top)
 				)
 			)
-			(property "Manufacturer_Part_Number" "B5B-XH-AM(LF)(SN)"
-				(at 16.51 -594.92 0)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -101,11 +87,10 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left top)
 				)
 			)
-			(property "Mouser Part Number" "306-B5BXHAMLFSN"
-				(at 16.51 -694.92 0)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -113,61 +98,133 @@
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left top)
 				)
 			)
-			(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/JST-Commercial/B5B-XH-AMLFSN?qs=cdbOS8ANM9CpaTRoZw%2FusA%3D%3D"
-				(at 16.51 -794.92 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
+			(symbol "Conn_01x05_Socket_1_1"
+				(polyline
+					(pts
+						(xy -1.27 5.08) (xy -0.508 5.08)
 					)
-					(justify left top)
-				)
-			)
-			(property "Arrow Part Number" "B5B-XH-AM(LF)(SN)"
-				(at 16.51 -894.92 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Arrow Price/Stock" "https://www.arrow.com/en/products/b5b-xh-am-lf-sn/jst-manufacturing.html?utm_currency=USD&region=europe"
-				(at 16.51 -994.92 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(symbol "B5B-XH-AM_LF__SN__1_1"
-				(rectangle
-					(start 5.08 2.54)
-					(end 15.24 -12.7)
 					(stroke
-						(width 0.254)
+						(width 0.1524)
 						(type default)
 					)
 					(fill
-						(type background)
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 2.54) (xy -0.508 2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 0) (xy -0.508 0)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -2.54) (xy -0.508 -2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -5.08) (xy -0.508 -5.08)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 4.572)
+					(mid -0.5058 5.08)
+					(end 0 5.588)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 2.032)
+					(mid -0.5058 2.54)
+					(end 0 3.048)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -0.508)
+					(mid -0.5058 0)
+					(end 0 0.508)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -3.048)
+					(mid -0.5058 -2.54)
+					(end 0 -2.032)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 0 -5.588)
+					(mid -0.5058 -5.08)
+					(end 0 -4.572)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
 					)
 				)
 				(pin passive line
-					(at 0 -10.16 0)
-					(length 5.08)
-					(name "1"
+					(at -5.08 5.08 0)
+					(length 3.81)
+					(name "Pin_1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -183,9 +240,9 @@
 					)
 				)
 				(pin passive line
-					(at 0 -7.62 0)
-					(length 5.08)
-					(name "2"
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -201,9 +258,9 @@
 					)
 				)
 				(pin passive line
-					(at 0 -5.08 0)
-					(length 5.08)
-					(name "3"
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -219,9 +276,9 @@
 					)
 				)
 				(pin passive line
-					(at 0 -2.54 0)
-					(length 5.08)
-					(name "4"
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -237,9 +294,9 @@
 					)
 				)
 				(pin passive line
-					(at 0 0 0)
-					(length 5.08)
-					(name "5"
+					(at -5.08 -5.08 0)
+					(length 3.81)
+					(name "Pin_5"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2603,16 +2660,6 @@
 		)
 		(uuid "3cc0032b-9507-4735-bdf2-2c2a3c517635")
 	)
-	(text "Fusible \n"
-		(exclude_from_sim no)
-		(at 42.164 35.306 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "4ef2445d-062b-4482-896b-acf66aff22f8")
-	)
 	(text "Common Mode Choke"
 		(exclude_from_sim no)
 		(at 131.318 45.212 0)
@@ -2633,16 +2680,6 @@
 		)
 		(uuid "61f00ddc-4f0f-412b-9bcb-e76c8091046d")
 	)
-	(text "GND valide ? Demander à EMC"
-		(exclude_from_sim no)
-		(at 74.422 23.876 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "7aa44c3e-461b-475d-a9ef-9594afe9f5d6")
-	)
 	(text "TRANSCEIVER 5V"
 		(exclude_from_sim no)
 		(at 187.706 32.258 0)
@@ -2654,22 +2691,10 @@
 		(uuid "a86ce30e-9803-48d9-a64c-45a66e9109d9")
 	)
 	(junction
-		(at 66.04 66.04)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1861e4c5-8932-41e6-af48-1769d3802519")
-	)
-	(junction
 		(at 156.21 48.26)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "22f067fd-2030-4dc3-bde1-e0563c526486")
-	)
-	(junction
-		(at 52.07 50.8)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "2d8ee7e8-daa8-42a9-9b80-b4adb512b3e3")
 	)
 	(junction
 		(at 238.76 50.8)
@@ -2694,12 +2719,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6b9d7b3f-3a9b-4b47-8fb2-f63ad76ae65f")
-	)
-	(junction
-		(at 66.04 48.26)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9431cfba-574a-474d-9e7a-5c810df019f5")
 	)
 	(junction
 		(at 156.21 66.04)
@@ -2751,16 +2770,6 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 50.8) (xy 54.61 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0b7f8450-2ff0-4883-9361-39e3555e6758")
-	)
-	(wire
-		(pts
 			(xy 234.95 62.23) (xy 240.03 62.23)
 		)
 		(stroke
@@ -2768,16 +2777,6 @@
 			(type default)
 		)
 		(uuid "0ff9f2a9-61ea-4204-b895-c00c33df9563")
-	)
-	(wire
-		(pts
-			(xy 46.99 55.88) (xy 66.04 55.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "113d46df-10e1-4e25-9c9f-d07e5bab3fb6")
 	)
 	(wire
 		(pts
@@ -2821,33 +2820,13 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 24.13) (xy 48.26 31.75)
+			(xy 48.26 29.21) (xy 48.26 31.75)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "28d5958f-c41c-4719-9dca-459eaf74ecff")
-	)
-	(wire
-		(pts
-			(xy 46.99 58.42) (xy 66.04 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "33794f43-7bfc-4b1f-840e-795be11c36d1")
-	)
-	(wire
-		(pts
-			(xy 52.07 50.8) (xy 52.07 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "396391ab-8d27-4601-bfd4-e8d05654571a")
 	)
 	(wire
 		(pts
@@ -2941,6 +2920,16 @@
 	)
 	(wire
 		(pts
+			(xy 43.18 50.8) (xy 54.61 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6bb9f835-f3cf-4cfd-af6f-2dd1f9979526")
+	)
+	(wire
+		(pts
 			(xy 119.38 66.04) (xy 77.47 66.04)
 		)
 		(stroke
@@ -2981,13 +2970,13 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 48.26) (xy 46.99 48.26)
+			(xy 43.18 48.26) (xy 48.26 48.26)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "8d0748c2-f3cd-4ce5-9686-421a153ba56a")
+		(uuid "840965aa-e382-45ea-9d28-00f0d0bded09")
 	)
 	(wire
 		(pts
@@ -3008,16 +2997,6 @@
 			(type default)
 		)
 		(uuid "923257ad-6096-4f76-8d57-af4310f6a3a7")
-	)
-	(wire
-		(pts
-			(xy 46.99 50.8) (xy 52.07 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "92989075-b943-49ef-a19b-c47af1f8c5ca")
 	)
 	(wire
 		(pts
@@ -3151,6 +3130,16 @@
 	)
 	(wire
 		(pts
+			(xy 43.18 53.34) (xy 49.53 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c8e7df78-0e25-411f-a00b-80718f54afcf")
+	)
+	(wire
+		(pts
 			(xy 49.53 63.5) (xy 49.53 53.34)
 		)
 		(stroke
@@ -3201,6 +3190,16 @@
 	)
 	(wire
 		(pts
+			(xy 43.18 55.88) (xy 66.04 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dfb8f6df-94b6-49d4-9099-b2c094fe290b")
+	)
+	(wire
+		(pts
 			(xy 156.21 66.04) (xy 177.8 66.04)
 		)
 		(stroke
@@ -3208,16 +3207,6 @@
 			(type default)
 		)
 		(uuid "e039310c-154f-43ee-8be4-d26277f872ad")
-	)
-	(wire
-		(pts
-			(xy 49.53 53.34) (xy 46.99 53.34)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e060105e-1f06-4b14-9a80-06be0b2716f0")
 	)
 	(wire
 		(pts
@@ -3258,6 +3247,16 @@
 			(type default)
 		)
 		(uuid "f9251e27-da6c-4011-90c0-94e69813bf32")
+	)
+	(wire
+		(pts
+			(xy 43.18 58.42) (xy 66.04 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fb9ed307-3614-4fba-9d59-67ef8811741d")
 	)
 	(wire
 		(pts
@@ -3383,7 +3382,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "DS04-254-2-01BK-SMT-TR"
+		(property "Value" "DTR CAN"
 			(at 160.782 60.452 0)
 			(hide yes)
 			(show_name no)
@@ -3620,85 +3619,6 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 66.04 48.26 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "18e9c800-ade3-43fd-94db-ee6176ceaa09")
-		(property "Reference" "CANH_brut1"
-			(at 61.976 40.132 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "TestPoint"
-			(at 62.992 42.926 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_1.5x1.5mm"
-			(at 60.96 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 60.96 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 66.04 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3c4826be-413a-405b-b1cf-2b28e027bcb3")
-		)
-		(instances
-			(project "PCB_Sensor AetherSwissKite"
-				(path "/38ce9290-46ce-40d4-92e9-66170b9ea568/c9e59096-1109-4517-9109-bf9c9eec6e1a"
-					(reference "CANH_brut1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
 		(at 54.61 50.8 0)
 		(mirror y)
 		(unit 1)
@@ -3808,7 +3728,7 @@
 				)
 			)
 		)
-		(property "Footprint" "B82789C223N2:B82789C223N2"
+		(property "Footprint" "KiCad_CommonMode:B82789C223N2"
 			(at 130.81 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -3942,7 +3862,7 @@
 	)
 	(symbol
 		(lib_id "power:+12V")
-		(at 48.26 24.13 0)
+		(at 48.26 29.21 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3953,7 +3873,7 @@
 		(fields_autoplaced yes)
 		(uuid "3d85d1d8-aa48-47ab-8ec5-ab594bc45bf7")
 		(property "Reference" "#PWR058"
-			(at 48.26 27.94 0)
+			(at 48.26 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3964,7 +3884,7 @@
 			)
 		)
 		(property "Value" "+12V"
-			(at 48.26 19.05 0)
+			(at 48.26 24.13 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3974,7 +3894,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 48.26 24.13 0)
+			(at 48.26 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3985,7 +3905,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 48.26 24.13 0)
+			(at 48.26 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3996,7 +3916,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+12V\""
-			(at 48.26 24.13 0)
+			(at 48.26 29.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4013,181 +3933,6 @@
 			(project "PCB_Sensor AetherSwissKite"
 				(path "/38ce9290-46ce-40d4-92e9-66170b9ea568/c9e59096-1109-4517-9109-bf9c9eec6e1a"
 					(reference "#PWR058")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "B5B-XH-AM_LF__SN_:B5B-XH-AM_LF__SN_")
-		(at 46.99 58.42 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "431f7dd5-76e8-438c-8e75-1626bf45f59a")
-		(property "Reference" "J4"
-			(at 36.83 40.64 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "B5B-XH-AM_LF__SN"
-			(at 36.83 43.18 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "B5BXHAMLFSN"
-			(at 30.48 -36.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Datasheet" "https://eu.mouser.com/ProductDetail/JST-Commercial/B5B-XH-AMLFSN?qs=cdbOS8ANM9CpaTRoZw%2FusA%3D%3D"
-			(at 30.48 -136.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Description" "Conn Shrouded Header (4 Sides) HDR 5 POS 2.5mm Solder ST Top Entry Thru-Hole Box"
-			(at 46.99 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Height" "7"
-			(at 30.48 -336.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Name" "JST (JAPAN SOLDERLESS TERMINALS)"
-			(at 30.48 -436.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Part_Number" "B5B-XH-AM(LF)(SN)"
-			(at 30.48 -536.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Part Number" "306-B5BXHAMLFSN"
-			(at 30.48 -636.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/JST-Commercial/B5B-XH-AMLFSN?qs=cdbOS8ANM9CpaTRoZw%2FusA%3D%3D"
-			(at 30.48 -736.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Arrow Part Number" "B5B-XH-AM(LF)(SN)"
-			(at 30.48 -836.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Arrow Price/Stock" "https://www.arrow.com/en/products/b5b-xh-am-lf-sn/jst-manufacturing.html?utm_currency=USD&region=europe"
-			(at 30.48 -936.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(pin "2"
-			(uuid "d0eea28a-5e01-4c37-b854-f5e0f8cce627")
-		)
-		(pin "4"
-			(uuid "c5359f15-ca1e-49a4-8d17-ea5dd86659ac")
-		)
-		(pin "3"
-			(uuid "8ffaa961-04df-4d90-9071-c99fc4785474")
-		)
-		(pin "1"
-			(uuid "df2c5a8b-32b4-4f59-b20a-2fc76eddd623")
-		)
-		(pin "5"
-			(uuid "a6fee66c-9a4f-458c-ac1c-19fe85e026b6")
-		)
-		(instances
-			(project "PCB_Sensor AetherSwissKite"
-				(path "/38ce9290-46ce-40d4-92e9-66170b9ea568/c9e59096-1109-4517-9109-bf9c9eec6e1a"
-					(reference "J4")
 					(unit 1)
 				)
 			)
@@ -4453,85 +4198,6 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 66.04 66.04 0)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "66c754b5-4ed9-457a-ad5f-d54c535e3566")
-		(property "Reference" "CANL_brut1"
-			(at 71.12 73.66 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "TestPoint"
-			(at 69.85 71.628 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_1.5x1.5mm"
-			(at 71.12 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 71.12 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 66.04 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5c8092e2-2add-47ec-8b3d-3d71c11e6f9d")
-		)
-		(instances
-			(project "PCB_Sensor AetherSwissKite"
-				(path "/38ce9290-46ce-40d4-92e9-66170b9ea568/c9e59096-1109-4517-9109-bf9c9eec6e1a"
-					(reference "CANL_brut1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
 		(at 146.05 59.69 0)
 		(mirror x)
 		(unit 1)
@@ -4698,7 +4364,7 @@
 		(dnp no)
 		(uuid "8514edb5-4100-4921-8d3c-70a4ba6b2fb2")
 		(property "Reference" "C2"
-			(at 247.396 55.626 90)
+			(at 247.904 52.578 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4707,8 +4373,8 @@
 				)
 			)
 		)
-		(property "Value" "0.1 µF"
-			(at 245.618 57.658 90)
+		(property "Value" "100nF"
+			(at 245.618 58.42 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4717,7 +4383,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Cap_EMMIE:CAPC2012X145N"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 248.92 53.6448 0)
 			(hide yes)
 			(show_name no)
@@ -4799,7 +4465,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "1812L:1812L"
 			(at 49.53 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -4843,84 +4509,6 @@
 			(project "PCB_Sensor AetherSwissKite"
 				(path "/38ce9290-46ce-40d4-92e9-66170b9ea568/c9e59096-1109-4517-9109-bf9c9eec6e1a"
 					(reference "F1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 52.07 73.66 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "868db655-91dd-47d8-ab33-207364b3694b")
-		(property "Reference" "#PWR025"
-			(at 52.07 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 52.07 78.74 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 52.07 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 52.07 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 52.07 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "dd5a4500-c917-4bfe-a116-0caee9399604")
-		)
-		(instances
-			(project "PCB_Sensor AetherSwissKite"
-				(path "/38ce9290-46ce-40d4-92e9-66170b9ea568/c9e59096-1109-4517-9109-bf9c9eec6e1a"
-					(reference "#PWR025")
 					(unit 1)
 				)
 			)
@@ -5015,7 +4603,7 @@
 		(dnp no)
 		(uuid "99bfbc17-f37c-439e-a74a-b4a980c5e48d")
 		(property "Reference" "C1"
-			(at 247.396 43.18 90)
+			(at 245.364 45.466 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5024,7 +4612,7 @@
 				)
 			)
 		)
-		(property "Value" "0.1 µF"
+		(property "Value" "100nF"
 			(at 245.872 38.608 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5034,7 +4622,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Cap_EMMIE:CAPC2012X145N"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
 			(at 248.92 40.9448 0)
 			(hide yes)
 			(show_name no)
@@ -5270,7 +4858,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "CRCW1206120RFKTA:RESC3216X60N"
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
 			(at 154.432 62.23 90)
 			(hide yes)
 			(show_name no)
@@ -5611,6 +5199,94 @@
 			(project "PCB_Sensor AetherSwissKite"
 				(path "/38ce9290-46ce-40d4-92e9-66170b9ea568/c9e59096-1109-4517-9109-bf9c9eec6e1a"
 					(reference "U8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x05_Socket")
+		(at 38.1 53.34 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ef33aa07-25fa-43eb-8c45-3c7a97bbec80")
+		(property "Reference" "J2"
+			(at 40.132 44.704 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "NMEA2000"
+			(at 40.132 61.468 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_JST:JST_XH_B5B-XH-A_1x05_P2.50mm_Vertical"
+			(at 38.1 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 38.1 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x05, script generated"
+			(at 38.1 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b082991c-3848-4593-884c-99056e8137ee")
+		)
+		(pin "2"
+			(uuid "a51d9296-f388-410c-8b97-89be780f8b55")
+		)
+		(pin "3"
+			(uuid "d11410ec-3150-4d18-8295-f1ca70cf252c")
+		)
+		(pin "4"
+			(uuid "825b267c-f53d-4953-98d0-2ec2612c0e82")
+		)
+		(pin "5"
+			(uuid "0d6c3338-0fd5-485c-b7a0-f93481a450a3")
+		)
+		(instances
+			(project "PCB_Sensor AetherSwissKite"
+				(path "/38ce9290-46ce-40d4-92e9-66170b9ea568/c9e59096-1109-4517-9109-bf9c9eec6e1a"
+					(reference "J2")
 					(unit 1)
 				)
 			)
