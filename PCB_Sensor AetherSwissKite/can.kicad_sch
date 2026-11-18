@@ -3394,7 +3394,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "DS04-254-2-01BK-SMT-TR:DS04254201BKSMTTR"
+		(property "Footprint" "DS04-254-2-01BK-SMT-TR:SW_DS04-254-2-01BK-SMT-TR"
 			(at 175.26 50.8 0)
 			(hide yes)
 			(show_name no)
