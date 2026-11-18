@@ -2649,6 +2649,16 @@
 		)
 		(uuid "ec0d0cd3-6090-49b0-8b3e-4c2554815a49")
 	)
+	(text "CAN MODULE TO NMEA"
+		(exclude_from_sim no)
+		(at 142.748 22.606 0)
+		(effects
+			(font
+				(size 1.905 1.905)
+			)
+		)
+		(uuid "0c2ef670-9d6b-4192-9edf-83449cc3ae0d")
+	)
 	(text "Desactivatable \nTermination \nResistor\n"
 		(exclude_from_sim no)
 		(at 157.48 42.926 0)
@@ -2689,6 +2699,26 @@
 			)
 		)
 		(uuid "a86ce30e-9803-48d9-a64c-45a66e9109d9")
+	)
+	(text_box ""
+		(exclude_from_sim no)
+		(at 31.242 24.384 0)
+		(size 240.284 56.642)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "b6daeed3-35d2-4515-9844-a093b3d19c03")
 	)
 	(junction
 		(at 156.21 48.26)
@@ -2820,7 +2850,7 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 29.21) (xy 48.26 31.75)
+			(xy 48.26 34.29) (xy 48.26 36.83)
 		)
 		(stroke
 			(width 0)
@@ -3050,7 +3080,7 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 39.37) (xy 48.26 48.26)
+			(xy 48.26 44.45) (xy 48.26 48.26)
 		)
 		(stroke
 			(width 0)
@@ -3371,7 +3401,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "06921e49-cb6b-4128-994d-b7be25525f67")
-		(property "Reference" "Switch1"
+		(property "Reference" "SW1"
 			(at 164.592 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3394,7 +3424,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "DS04-254-2-01BK-SMT-TR:SW_DS04-254-2-01BK-SMT-TR"
+		(property "Footprint" "Button_Switch_SMD:SW_DIP_SPSTx01_Slide_9.78x4.72mm_W8.61mm_P2.54mm"
 			(at 175.26 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -3534,7 +3564,7 @@
 		(instances
 			(project "PCB_Sensor AetherSwissKite"
 				(path "/38ce9290-46ce-40d4-92e9-66170b9ea568/c9e59096-1109-4517-9109-bf9c9eec6e1a"
-					(reference "Switch1")
+					(reference "SW1")
 					(unit 1)
 				)
 			)
@@ -3551,7 +3581,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0b1fef82-345c-43ea-8918-ea3dc439cbb4")
-		(property "Reference" "#PWR065"
+		(property "Reference" "#PWR07"
 			(at 256.54 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -3611,7 +3641,7 @@
 		(instances
 			(project "PCB_Sensor AetherSwissKite"
 				(path "/38ce9290-46ce-40d4-92e9-66170b9ea568/c9e59096-1109-4517-9109-bf9c9eec6e1a"
-					(reference "#PWR065")
+					(reference "#PWR07")
 					(unit 1)
 				)
 			)
@@ -3629,8 +3659,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "280129e7-b69c-4cca-a32c-df746f34cf6d")
-		(property "Reference" "Shield1"
-			(at 52.324 44.958 0)
+		(property "Reference" "TP1"
+			(at 58.166 46.99 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3640,8 +3670,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "TestPoint"
-			(at 52.324 42.672 0)
+		(property "Value" "Shield"
+			(at 56.388 49.53 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3690,7 +3720,7 @@
 		(instances
 			(project "PCB_Sensor AetherSwissKite"
 				(path "/38ce9290-46ce-40d4-92e9-66170b9ea568/c9e59096-1109-4517-9109-bf9c9eec6e1a"
-					(reference "Shield1")
+					(reference "TP1")
 					(unit 1)
 				)
 			)
@@ -3794,7 +3824,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "34869069-19a0-4e72-8dc9-4a17edfd2287")
-		(property "Reference" "#PWR059"
+		(property "Reference" "#PWR02"
 			(at 49.53 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -3854,7 +3884,7 @@
 		(instances
 			(project "PCB_Sensor AetherSwissKite"
 				(path "/38ce9290-46ce-40d4-92e9-66170b9ea568/c9e59096-1109-4517-9109-bf9c9eec6e1a"
-					(reference "#PWR059")
+					(reference "#PWR02")
 					(unit 1)
 				)
 			)
@@ -3862,7 +3892,7 @@
 	)
 	(symbol
 		(lib_id "power:+12V")
-		(at 48.26 29.21 0)
+		(at 48.26 34.29 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3870,10 +3900,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "3d85d1d8-aa48-47ab-8ec5-ab594bc45bf7")
-		(property "Reference" "#PWR058"
-			(at 48.26 33.02 0)
+		(property "Reference" "#PWR01"
+			(at 48.26 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3884,7 +3913,7 @@
 			)
 		)
 		(property "Value" "+12V"
-			(at 48.26 24.13 0)
+			(at 52.07 31.496 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3894,7 +3923,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 48.26 29.21 0)
+			(at 48.26 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3905,7 +3934,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 48.26 29.21 0)
+			(at 48.26 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3916,7 +3945,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+12V\""
-			(at 48.26 29.21 0)
+			(at 48.26 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3932,7 +3961,7 @@
 		(instances
 			(project "PCB_Sensor AetherSwissKite"
 				(path "/38ce9290-46ce-40d4-92e9-66170b9ea568/c9e59096-1109-4517-9109-bf9c9eec6e1a"
-					(reference "#PWR058")
+					(reference "#PWR01")
 					(unit 1)
 				)
 			)
@@ -4130,7 +4159,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "54cc2479-6794-4c59-a090-fa7c5ec5591f")
-		(property "Reference" "#PWR064"
+		(property "Reference" "#PWR05"
 			(at 251.46 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -4190,7 +4219,7 @@
 		(instances
 			(project "PCB_Sensor AetherSwissKite"
 				(path "/38ce9290-46ce-40d4-92e9-66170b9ea568/c9e59096-1109-4517-9109-bf9c9eec6e1a"
-					(reference "#PWR064")
+					(reference "#PWR05")
 					(unit 1)
 				)
 			)
@@ -4208,8 +4237,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6d1bcc6f-19d4-40b0-9f91-efbe5028bbd7")
-		(property "Reference" "CANL_filter1"
-			(at 152.654 67.818 0)
+		(property "Reference" "TP3"
+			(at 150.114 65.278 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4219,8 +4248,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "TestPoint"
-			(at 149.606 65.278 0)
+		(property "Value" "CANL_filt1"
+			(at 151.13 67.564 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4230,7 +4259,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_1.5x1.5mm"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D3.0mm"
 			(at 151.13 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -4269,7 +4298,7 @@
 		(instances
 			(project "PCB_Sensor AetherSwissKite"
 				(path "/38ce9290-46ce-40d4-92e9-66170b9ea568/c9e59096-1109-4517-9109-bf9c9eec6e1a"
-					(reference "CANL_filter1")
+					(reference "TP3")
 					(unit 1)
 				)
 			)
@@ -4286,7 +4315,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7f686499-bee2-4e74-9f15-c17a6c4236ca")
-		(property "Reference" "#PWR062"
+		(property "Reference" "#PWR06"
 			(at 256.54 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -4346,7 +4375,7 @@
 		(instances
 			(project "PCB_Sensor AetherSwissKite"
 				(path "/38ce9290-46ce-40d4-92e9-66170b9ea568/c9e59096-1109-4517-9109-bf9c9eec6e1a"
-					(reference "#PWR062")
+					(reference "#PWR06")
 					(unit 1)
 				)
 			)
@@ -4433,7 +4462,7 @@
 	)
 	(symbol
 		(lib_id "Device:Polyfuse")
-		(at 48.26 35.56 0)
+		(at 48.26 40.64 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4444,7 +4473,7 @@
 		(fields_autoplaced yes)
 		(uuid "8619f252-4ed6-48e2-94d9-11e2132fa894")
 		(property "Reference" "F1"
-			(at 50.8 34.2899 0)
+			(at 50.8 39.3699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4455,7 +4484,7 @@
 			)
 		)
 		(property "Value" "Polyfuse"
-			(at 50.8 36.8299 0)
+			(at 50.8 41.9099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4466,7 +4495,7 @@
 			)
 		)
 		(property "Footprint" "1812L:1812L"
-			(at 49.53 40.64 0)
+			(at 49.53 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4478,7 +4507,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 48.26 35.56 0)
+			(at 48.26 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4489,7 +4518,7 @@
 			)
 		)
 		(property "Description" "Resettable fuse, polymeric positive temperature coefficient"
-			(at 48.26 35.56 0)
+			(at 48.26 40.64 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4525,7 +4554,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "94a5b3d1-21a0-4082-b3d5-cd511b52e505")
-		(property "Reference" "#PWR063"
+		(property "Reference" "#PWR08"
 			(at 260.35 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -4585,7 +4614,7 @@
 		(instances
 			(project "PCB_Sensor AetherSwissKite"
 				(path "/38ce9290-46ce-40d4-92e9-66170b9ea568/c9e59096-1109-4517-9109-bf9c9eec6e1a"
-					(reference "#PWR063")
+					(reference "#PWR08")
 					(unit 1)
 				)
 			)
@@ -4682,7 +4711,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c38752bd-006b-48bd-917d-a1602b7126cc")
-		(property "Reference" "#PWR060"
+		(property "Reference" "#PWR03"
 			(at 106.68 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -4742,7 +4771,7 @@
 		(instances
 			(project "PCB_Sensor AetherSwissKite"
 				(path "/38ce9290-46ce-40d4-92e9-66170b9ea568/c9e59096-1109-4517-9109-bf9c9eec6e1a"
-					(reference "#PWR060")
+					(reference "#PWR03")
 					(unit 1)
 				)
 			)
@@ -4759,7 +4788,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c3e9bd36-ee63-4969-ae61-8c2595eb3b43")
-		(property "Reference" "#PWR061"
+		(property "Reference" "#PWR04"
 			(at 232.41 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -4819,7 +4848,7 @@
 		(instances
 			(project "PCB_Sensor AetherSwissKite"
 				(path "/38ce9290-46ce-40d4-92e9-66170b9ea568/c9e59096-1109-4517-9109-bf9c9eec6e1a"
-					(reference "#PWR061")
+					(reference "#PWR04")
 					(unit 1)
 				)
 			)
@@ -4847,7 +4876,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "120"
+		(property "Value" "120R"
 			(at 157.988 63.4999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4918,7 +4947,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d7061145-f27e-46c3-969f-41f28819f772")
-		(property "Reference" "CANH_filt1"
+		(property "Reference" "TP2"
 			(at 142.494 46.482 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4929,8 +4958,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "TestPoint"
-			(at 142.24 48.768 0)
+		(property "Value" "CANHH_flit1"
+			(at 140.97 49.022 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4940,7 +4969,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_1.5x1.5mm"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D3.0mm"
 			(at 140.97 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -4979,7 +5008,7 @@
 		(instances
 			(project "PCB_Sensor AetherSwissKite"
 				(path "/38ce9290-46ce-40d4-92e9-66170b9ea568/c9e59096-1109-4517-9109-bf9c9eec6e1a"
-					(reference "CANH_filt1")
+					(reference "TP2")
 					(unit 1)
 				)
 			)
@@ -4996,7 +5025,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e22d2c33-96d1-472b-8977-474c27de6965")
-		(property "Reference" "U8"
+		(property "Reference" "U1"
 			(at 210.82 17.272 0)
 			(hide yes)
 			(show_name no)
@@ -5198,7 +5227,7 @@
 		(instances
 			(project "PCB_Sensor AetherSwissKite"
 				(path "/38ce9290-46ce-40d4-92e9-66170b9ea568/c9e59096-1109-4517-9109-bf9c9eec6e1a"
-					(reference "U8")
+					(reference "U1")
 					(unit 1)
 				)
 			)
@@ -5215,7 +5244,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ef33aa07-25fa-43eb-8c45-3c7a97bbec80")
-		(property "Reference" "J2"
+		(property "Reference" "J1"
 			(at 40.132 44.704 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5286,7 +5315,7 @@
 		(instances
 			(project "PCB_Sensor AetherSwissKite"
 				(path "/38ce9290-46ce-40d4-92e9-66170b9ea568/c9e59096-1109-4517-9109-bf9c9eec6e1a"
-					(reference "J2")
+					(reference "J1")
 					(unit 1)
 				)
 			)
