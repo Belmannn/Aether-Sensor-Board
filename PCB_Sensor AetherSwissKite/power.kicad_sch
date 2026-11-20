@@ -5577,7 +5577,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D3.0mm"
+		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
 			(at 129.54 38.1 0)
 			(hide yes)
 			(show_name no)

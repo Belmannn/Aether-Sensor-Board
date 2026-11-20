@@ -37,8 +37,6 @@
       "grid",
       "footprints_front",
       "footprints_back",
-      "footprint_values",
-      "footprint_references",
       "tracks",
       "drc_errors",
       "drawing_sheet",
@@ -92,16 +90,16 @@
       9
     ],
     "col_widths": [
-      222,
-      207,
+      148,
+      138,
       143,
       143,
       144,
       191,
       140,
       149,
-      136,
-      136
+      91,
+      91
     ],
     "custom_group_rules": [],
     "expanded_rows": [],
