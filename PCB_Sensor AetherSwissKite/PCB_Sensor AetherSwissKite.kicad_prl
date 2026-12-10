@@ -1,10 +1,12 @@
 {
   "board": {
-    "active_layer": 25,
+    "active_layer": 0,
     "active_layer_preset": "",
     "auto_track_width": false,
     "hidden_netclasses": [],
-    "hidden_nets": [],
+    "hidden_nets": [
+      "GND"
+    ],
     "high_contrast_mode": 0,
     "net_color_mode": 1,
     "opacity": {
@@ -90,7 +92,7 @@
       9
     ],
     "col_widths": [
-      148,
+      149,
       138,
       143,
       143,
@@ -98,8 +100,8 @@
       191,
       140,
       149,
-      91,
-      91
+      92,
+      92
     ],
     "custom_group_rules": [],
     "expanded_rows": [],

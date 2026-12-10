@@ -2509,16 +2509,6 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 33.02) (xy 73.66 36.83)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3181050a-a4ca-46e5-8f8d-3a192c87ae76")
-	)
-	(wire
-		(pts
 			(xy 109.22 31.75) (xy 109.22 35.56)
 		)
 		(stroke
@@ -2749,16 +2739,6 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 41.91) (xy 73.66 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b559d17a-bb29-4058-b443-dc4b565f28af")
-	)
-	(wire
-		(pts
 			(xy 140.97 43.18) (xy 140.97 40.64)
 		)
 		(stroke
@@ -2958,7 +2938,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -3042,7 +3022,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0462c278-d4d4-43bf-ad85-c755bc948314")
-		(property "Reference" "#PWR018"
+		(property "Reference" "#PWR016"
 			(at 121.92 129.54 0)
 			(hide yes)
 			(show_name no)
@@ -3102,7 +3082,7 @@
 		(instances
 			(project "PCB_Sensor AetherSwissKite"
 				(path "/38ce9290-46ce-40d4-92e9-66170b9ea568/090440f9-1cd4-402a-b281-b9426e46a5ca"
-					(reference "#PWR018")
+					(reference "#PWR016")
 					(unit 1)
 				)
 			)
@@ -3120,7 +3100,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1047cacc-f329-4192-b686-e2313224b309")
-		(property "Reference" "#PWR024"
+		(property "Reference" "#PWR022"
 			(at 185.42 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -3180,7 +3160,7 @@
 		(instances
 			(project "PCB_Sensor AetherSwissKite"
 				(path "/38ce9290-46ce-40d4-92e9-66170b9ea568/090440f9-1cd4-402a-b281-b9426e46a5ca"
-					(reference "#PWR024")
+					(reference "#PWR022")
 					(unit 1)
 				)
 			)
@@ -3572,7 +3552,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "231b28dd-424e-4c8c-8292-6cff5398b06c")
-		(property "Reference" "#PWR021"
+		(property "Reference" "#PWR019"
 			(at 140.97 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -3632,7 +3612,7 @@
 		(instances
 			(project "PCB_Sensor AetherSwissKite"
 				(path "/38ce9290-46ce-40d4-92e9-66170b9ea568/090440f9-1cd4-402a-b281-b9426e46a5ca"
-					(reference "#PWR021")
+					(reference "#PWR019")
 					(unit 1)
 				)
 			)
@@ -3727,7 +3707,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3388d764-253e-4a51-b084-bf3ce622096f")
-		(property "Reference" "#PWR016"
+		(property "Reference" "#PWR014"
 			(at 109.22 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -3787,7 +3767,7 @@
 		(instances
 			(project "PCB_Sensor AetherSwissKite"
 				(path "/38ce9290-46ce-40d4-92e9-66170b9ea568/090440f9-1cd4-402a-b281-b9426e46a5ca"
-					(reference "#PWR016")
+					(reference "#PWR014")
 					(unit 1)
 				)
 			)
@@ -3805,7 +3785,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3a74acb8-4b73-4dbe-8bc8-8b061c5b940d")
-		(property "Reference" "#PWR015"
+		(property "Reference" "#PWR013"
 			(at 109.22 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -3865,7 +3845,7 @@
 		(instances
 			(project "PCB_Sensor AetherSwissKite"
 				(path "/38ce9290-46ce-40d4-92e9-66170b9ea568/090440f9-1cd4-402a-b281-b9426e46a5ca"
-					(reference "#PWR015")
+					(reference "#PWR013")
 					(unit 1)
 				)
 			)
@@ -4270,7 +4250,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "54020c22-dc87-4359-90f8-411cd2df2e04")
-		(property "Reference" "#PWR025"
+		(property "Reference" "#PWR023"
 			(at 199.39 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -4330,7 +4310,7 @@
 		(instances
 			(project "PCB_Sensor AetherSwissKite"
 				(path "/38ce9290-46ce-40d4-92e9-66170b9ea568/090440f9-1cd4-402a-b281-b9426e46a5ca"
-					(reference "#PWR025")
+					(reference "#PWR023")
 					(unit 1)
 				)
 			)
@@ -4348,7 +4328,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5c87ff3b-f54c-4705-ad63-25937c238366")
-		(property "Reference" "#FLG01"
+		(property "Reference" "#FLG02"
 			(at 178.435 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -4409,7 +4389,7 @@
 		(instances
 			(project "PCB_Sensor AetherSwissKite"
 				(path "/38ce9290-46ce-40d4-92e9-66170b9ea568/090440f9-1cd4-402a-b281-b9426e46a5ca"
-					(reference "#FLG01")
+					(reference "#FLG02")
 					(unit 1)
 				)
 			)
@@ -4427,7 +4407,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6c36de04-4839-49de-8b3e-44f56d968166")
-		(property "Reference" "#PWR019"
+		(property "Reference" "#PWR017"
 			(at 123.19 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -4487,7 +4467,7 @@
 		(instances
 			(project "PCB_Sensor AetherSwissKite"
 				(path "/38ce9290-46ce-40d4-92e9-66170b9ea568/090440f9-1cd4-402a-b281-b9426e46a5ca"
-					(reference "#PWR019")
+					(reference "#PWR017")
 					(unit 1)
 				)
 			)
@@ -4505,7 +4485,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "892e6ea2-27e4-4981-81e6-78c94b36f873")
-		(property "Reference" "#PWR026"
+		(property "Reference" "#PWR024"
 			(at 218.44 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -4565,7 +4545,7 @@
 		(instances
 			(project "PCB_Sensor AetherSwissKite"
 				(path "/38ce9290-46ce-40d4-92e9-66170b9ea568/090440f9-1cd4-402a-b281-b9426e46a5ca"
-					(reference "#PWR026")
+					(reference "#PWR024")
 					(unit 1)
 				)
 			)
@@ -4583,7 +4563,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8f0f1795-63b8-4ad7-90cb-7e01935624e2")
-		(property "Reference" "#PWR023"
+		(property "Reference" "#PWR021"
 			(at 154.94 118.11 0)
 			(hide yes)
 			(show_name no)
@@ -4643,7 +4623,7 @@
 		(instances
 			(project "PCB_Sensor AetherSwissKite"
 				(path "/38ce9290-46ce-40d4-92e9-66170b9ea568/090440f9-1cd4-402a-b281-b9426e46a5ca"
-					(reference "#PWR023")
+					(reference "#PWR021")
 					(unit 1)
 				)
 			)
@@ -5050,83 +5030,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 73.66 53.34 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "989e3a40-1ca4-401c-9042-fedc5aa1cd35")
-		(property "Reference" "#PWR014"
-			(at 73.66 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 73.66 59.69 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 73.66 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 73.66 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 73.66 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "89acf66a-3ed0-44aa-861d-291c15ea6af0")
-		)
-		(instances
-			(project "PCB_Sensor AetherSwissKite"
-				(path "/38ce9290-46ce-40d4-92e9-66170b9ea568/090440f9-1cd4-402a-b281-b9426e46a5ca"
-					(reference "#PWR014")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C_Small")
 		(at 218.44 49.53 0)
 		(unit 1)
@@ -5159,7 +5062,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 218.44 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -5582,7 +5485,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cd254796-7dcf-483a-89cb-6d4cdf0659bb")
-		(property "Reference" "#PWR017"
+		(property "Reference" "#PWR015"
 			(at 119.38 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -5642,7 +5545,7 @@
 		(instances
 			(project "PCB_Sensor AetherSwissKite"
 				(path "/38ce9290-46ce-40d4-92e9-66170b9ea568/090440f9-1cd4-402a-b281-b9426e46a5ca"
-					(reference "#PWR017")
+					(reference "#PWR015")
 					(unit 1)
 				)
 			)
@@ -5655,7 +5558,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -5804,206 +5707,6 @@
 			(project "PCB_Sensor AetherSwissKite"
 				(path "/38ce9290-46ce-40d4-92e9-66170b9ea568/090440f9-1cd4-402a-b281-b9426e46a5ca"
 					(reference "C3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small")
-		(at 73.66 39.37 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d696d40d-e457-4d08-96c6-f273ce5ce002")
-		(property "Reference" "R3"
-			(at 68.58 38.1 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Value" "470R"
-			(at 68.58 40.64 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
-			(at 73.66 39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.mouser.ch/ProductDetail/YAGEO/RC0805FR-13330RL?qs=m6lXFsvg5e3x6bpntMP30g%3D%3D"
-			(at 73.66 39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor, small symbol"
-			(at 73.66 39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Arrow Part Number" ""
-			(at 73.66 39.37 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Arrow Price/Stock" ""
-			(at 73.66 39.37 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "CREATOR" ""
-			(at 73.66 39.37 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description_1" ""
-			(at 73.66 39.37 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Height" ""
-			(at 73.66 39.37 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer_Name" ""
-			(at 73.66 39.37 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer_Part_Number" ""
-			(at 73.66 39.37 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser Part Number" ""
-			(at 73.66 39.37 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser Price/Stock" ""
-			(at 73.66 39.37 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Purchase-URL" ""
-			(at 73.66 39.37 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "VERIFIER" ""
-			(at 73.66 39.37 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "7ebff608-7d6b-49a0-81a1-d3b634692cf8")
-		)
-		(pin "1"
-			(uuid "872f30f9-6bf0-4904-a1f6-1f7ba9b17a01")
-		)
-		(instances
-			(project "PCB_Sensor AetherSwissKite"
-				(path "/38ce9290-46ce-40d4-92e9-66170b9ea568/090440f9-1cd4-402a-b281-b9426e46a5ca"
-					(reference "R3")
 					(unit 1)
 				)
 			)
@@ -6302,84 +6005,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+5V")
-		(at 73.66 33.02 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "ec5cd4d6-a5a9-43f6-876b-91c047ff4180")
-		(property "Reference" "#PWR013"
-			(at 73.66 36.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 73.66 27.94 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 73.66 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 73.66 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 73.66 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "ca6a3df3-9d49-4aab-bb18-5018a026eaf2")
-		)
-		(instances
-			(project "PCB_Sensor AetherSwissKite"
-				(path "/38ce9290-46ce-40d4-92e9-66170b9ea568/090440f9-1cd4-402a-b281-b9426e46a5ca"
-					(reference "#PWR013")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_name "C_Small_1")
 		(lib_id "Device:C_Small")
 		(at 116.84 115.57 0)
@@ -6473,7 +6098,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f7f095c4-682a-4102-ab24-37e8d832a066")
-		(property "Reference" "#PWR022"
+		(property "Reference" "#PWR020"
 			(at 154.94 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -6533,7 +6158,7 @@
 		(instances
 			(project "PCB_Sensor AetherSwissKite"
 				(path "/38ce9290-46ce-40d4-92e9-66170b9ea568/090440f9-1cd4-402a-b281-b9426e46a5ca"
-					(reference "#PWR022")
+					(reference "#PWR020")
 					(unit 1)
 				)
 			)
@@ -6551,7 +6176,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ff0499b1-e209-4868-9fc3-259a1f003917")
-		(property "Reference" "#PWR020"
+		(property "Reference" "#PWR018"
 			(at 140.97 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -6611,221 +6236,7 @@
 		(instances
 			(project "PCB_Sensor AetherSwissKite"
 				(path "/38ce9290-46ce-40d4-92e9-66170b9ea568/090440f9-1cd4-402a-b281-b9426e46a5ca"
-					(reference "#PWR020")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:LED")
-		(at 73.66 49.53 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "ff2993e2-529b-4ad2-995c-d5fc1f8ac359")
-		(property "Reference" "D3"
-			(at 77.47 49.8474 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "LED"
-			(at 77.47 52.3874 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder"
-			(at 73.66 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://eu.mouser.com/ProductDetail/Kingbright/APT2012SGC?qs=SxaZfIVsCL28XycY%2FuxqiQ%3D%3D"
-			(at 73.66 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Light emitting diode"
-			(at 73.66 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 73.66 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Arrow Part Number" ""
-			(at 73.66 49.53 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Arrow Price/Stock" ""
-			(at 73.66 49.53 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "CREATOR" ""
-			(at 73.66 49.53 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description_1" ""
-			(at 73.66 49.53 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Height" ""
-			(at 73.66 49.53 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer_Name" ""
-			(at 73.66 49.53 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer_Part_Number" ""
-			(at 73.66 49.53 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser Part Number" ""
-			(at 73.66 49.53 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Mouser Price/Stock" ""
-			(at 73.66 49.53 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Purchase-URL" ""
-			(at 73.66 49.53 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "VERIFIER" ""
-			(at 73.66 49.53 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "bfc342ed-5d68-4f25-a4a3-a66d8ad7c905")
-		)
-		(pin "2"
-			(uuid "0f90a8e2-fc24-494f-82a4-d8c2b9ab7340")
-		)
-		(instances
-			(project "PCB_Sensor AetherSwissKite"
-				(path "/38ce9290-46ce-40d4-92e9-66170b9ea568/090440f9-1cd4-402a-b281-b9426e46a5ca"
-					(reference "D3")
+					(reference "#PWR018")
 					(unit 1)
 				)
 			)
