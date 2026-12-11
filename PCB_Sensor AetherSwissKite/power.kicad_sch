@@ -2943,7 +2943,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0102f29f-96df-42cd-8b2e-e9a724aba546")
-		(property "Reference" "TP5"
+		(property "Reference" "TP3"
 			(at 101.854 31.496 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3004,7 +3004,7 @@
 		(instances
 			(project "PCB_Sensor AetherSwissKite"
 				(path "/38ce9290-46ce-40d4-92e9-66170b9ea568/090440f9-1cd4-402a-b281-b9426e46a5ca"
-					(reference "TP5")
+					(reference "TP3")
 					(unit 1)
 				)
 			)
@@ -5563,7 +5563,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cddbd014-55fa-4438-ae91-eca78d6787f6")
-		(property "Reference" "TP6"
+		(property "Reference" "TP4"
 			(at 133.858 29.718 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5624,7 +5624,7 @@
 		(instances
 			(project "PCB_Sensor AetherSwissKite"
 				(path "/38ce9290-46ce-40d4-92e9-66170b9ea568/090440f9-1cd4-402a-b281-b9426e46a5ca"
-					(reference "TP6")
+					(reference "TP4")
 					(unit 1)
 				)
 			)

@@ -2481,12 +2481,6 @@
 		(uuid "615a9846-6047-4712-aba8-091f52ee705c")
 	)
 	(junction
-		(at 146.05 59.69)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6b9d7b3f-3a9b-4b47-8fb2-f63ad76ae65f")
-	)
-	(junction
 		(at 49.53 67.31)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2497,12 +2491,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e796db48-c9ef-4937-816e-05483a3a8996")
-	)
-	(junction
-		(at 146.05 54.61)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f94d7471-37bb-4862-bbe7-8f5696b2d8d1")
 	)
 	(wire
 		(pts
@@ -2706,16 +2694,6 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 59.69) (xy 146.05 59.69)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7c6f9282-aef3-49cb-b150-18c965c61a3d")
-	)
-	(wire
-		(pts
 			(xy 43.18 48.26) (xy 48.26 48.26)
 		)
 		(stroke
@@ -2826,7 +2804,7 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 54.61) (xy 146.05 54.61)
+			(xy 135.89 54.61) (xy 151.13 54.61)
 		)
 		(stroke
 			(width 0)
@@ -2896,7 +2874,7 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 59.69) (xy 151.13 59.69)
+			(xy 135.89 59.69) (xy 151.13 59.69)
 		)
 		(stroke
 			(width 0)
@@ -2913,16 +2891,6 @@
 			(type default)
 		)
 		(uuid "d5e47e42-4119-41bf-8410-e1d83d353df8")
-	)
-	(wire
-		(pts
-			(xy 146.05 54.61) (xy 151.13 54.61)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dbd735f1-02e7-4bd2-b338-bffee0fd894e")
 	)
 	(wire
 		(pts
@@ -3582,7 +3550,7 @@
 				)
 			)
 		)
-		(property "Value" "ESD2CAN24DBZRQ1"
+		(property "Value" "PESD2CAN"
 			(at 91.44 50.546 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3892,85 +3860,6 @@
 			(project "PCB_Sensor AetherSwissKite"
 				(path "/38ce9290-46ce-40d4-92e9-66170b9ea568/c9e59096-1109-4517-9109-bf9c9eec6e1a"
 					(reference "#FLG01")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 146.05 59.69 0)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "6d1bcc6f-19d4-40b0-9f91-efbe5028bbd7")
-		(property "Reference" "TP4"
-			(at 150.114 65.278 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "CANL_filt1"
-			(at 151.13 67.564 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
-			(at 151.13 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 151.13 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 146.05 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6f1d5ec3-c557-4f1e-9290-c50bebf0e4aa")
-		)
-		(instances
-			(project "PCB_Sensor AetherSwissKite"
-				(path "/38ce9290-46ce-40d4-92e9-66170b9ea568/c9e59096-1109-4517-9109-bf9c9eec6e1a"
-					(reference "TP4")
 					(unit 1)
 				)
 			)
@@ -4521,85 +4410,6 @@
 			(project "PCB_Sensor AetherSwissKite"
 				(path "/38ce9290-46ce-40d4-92e9-66170b9ea568/c9e59096-1109-4517-9109-bf9c9eec6e1a"
 					(reference "#PWR04")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:TestPoint")
-		(at 146.05 54.61 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d7061145-f27e-46c3-969f-41f28819f772")
-		(property "Reference" "TP3"
-			(at 142.494 46.482 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "CANHH_flit1"
-			(at 140.97 49.022 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_D2.0mm"
-			(at 140.97 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 140.97 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "test point"
-			(at 146.05 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "556c200d-3ede-4f39-974f-5d7284745937")
-		)
-		(instances
-			(project "PCB_Sensor AetherSwissKite"
-				(path "/38ce9290-46ce-40d4-92e9-66170b9ea568/c9e59096-1109-4517-9109-bf9c9eec6e1a"
-					(reference "TP3")
 					(unit 1)
 				)
 			)

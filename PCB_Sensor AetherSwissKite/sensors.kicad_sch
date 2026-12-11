@@ -5140,7 +5140,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "208038b6-3f91-4e8e-b5ad-3aded6db82fa")
-		(property "Reference" "TP18"
+		(property "Reference" "TP16"
 			(at 92.71 141.4779 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5201,7 +5201,7 @@
 		(instances
 			(project "PCB_Sensor AetherSwissKite"
 				(path "/38ce9290-46ce-40d4-92e9-66170b9ea568/47715e77-c806-45e3-b5a3-202e49ca2ad0"
-					(reference "TP18")
+					(reference "TP16")
 					(unit 1)
 				)
 			)
@@ -6432,7 +6432,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "562225bf-0b84-457a-822a-2dd15e25b962")
-		(property "Reference" "TP19"
+		(property "Reference" "TP17"
 			(at 95.25 29.7179 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6493,7 +6493,7 @@
 		(instances
 			(project "PCB_Sensor AetherSwissKite"
 				(path "/38ce9290-46ce-40d4-92e9-66170b9ea568/47715e77-c806-45e3-b5a3-202e49ca2ad0"
-					(reference "TP19")
+					(reference "TP17")
 					(unit 1)
 				)
 			)
@@ -6588,7 +6588,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5d5cffcf-a4a3-4668-95fd-f5e67ac81d3b")
-		(property "Reference" "TP21"
+		(property "Reference" "TP19"
 			(at 194.31 29.7179 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6649,7 +6649,7 @@
 		(instances
 			(project "PCB_Sensor AetherSwissKite"
 				(path "/38ce9290-46ce-40d4-92e9-66170b9ea568/47715e77-c806-45e3-b5a3-202e49ca2ad0"
-					(reference "TP21")
+					(reference "TP19")
 					(unit 1)
 				)
 			)
@@ -6824,7 +6824,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "62af05cf-258a-4b22-8c7e-eef738cefb96")
-		(property "Reference" "TP23"
+		(property "Reference" "TP21"
 			(at 195.58 85.5979 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6885,7 +6885,7 @@
 		(instances
 			(project "PCB_Sensor AetherSwissKite"
 				(path "/38ce9290-46ce-40d4-92e9-66170b9ea568/47715e77-c806-45e3-b5a3-202e49ca2ad0"
-					(reference "TP23")
+					(reference "TP21")
 					(unit 1)
 				)
 			)
@@ -9145,7 +9145,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a8fdfe40-c8b8-4331-9ce2-53a6ccd04dd3")
-		(property "Reference" "TP20"
+		(property "Reference" "TP18"
 			(at 96.52 84.3279 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9206,7 +9206,7 @@
 		(instances
 			(project "PCB_Sensor AetherSwissKite"
 				(path "/38ce9290-46ce-40d4-92e9-66170b9ea568/47715e77-c806-45e3-b5a3-202e49ca2ad0"
-					(reference "TP20")
+					(reference "TP18")
 					(unit 1)
 				)
 			)
@@ -10740,7 +10740,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ee7f37de-9d26-4d22-ac74-483d91ee9ead")
-		(property "Reference" "TP22"
+		(property "Reference" "TP20"
 			(at 194.31 142.7479 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10801,7 +10801,7 @@
 		(instances
 			(project "PCB_Sensor AetherSwissKite"
 				(path "/38ce9290-46ce-40d4-92e9-66170b9ea568/47715e77-c806-45e3-b5a3-202e49ca2ad0"
-					(reference "TP22")
+					(reference "TP20")
 					(unit 1)
 				)
 			)

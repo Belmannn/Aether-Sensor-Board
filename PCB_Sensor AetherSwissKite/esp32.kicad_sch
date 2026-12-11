@@ -8280,7 +8280,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "06e53a5f-9a74-4683-9685-0069524d74de")
-		(property "Reference" "TP13"
+		(property "Reference" "TP11"
 			(at 129.286 91.44 90)
 			(hide yes)
 			(show_name no)
@@ -8340,7 +8340,7 @@
 		(instances
 			(project "PCB_Sensor AetherSwissKite"
 				(path "/38ce9290-46ce-40d4-92e9-66170b9ea568/84c3bfc4-d0af-4b66-aa34-02a058a7dd64"
-					(reference "TP13")
+					(reference "TP11")
 					(unit 1)
 				)
 			)
@@ -8357,7 +8357,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0eb38fe2-9240-4d33-adbb-5e96f6333c56")
-		(property "Reference" "TP10"
+		(property "Reference" "TP8"
 			(at 57.658 112.522 0)
 			(hide yes)
 			(show_name no)
@@ -8419,7 +8419,7 @@
 		(instances
 			(project "PCB_Sensor AetherSwissKite"
 				(path "/38ce9290-46ce-40d4-92e9-66170b9ea568/84c3bfc4-d0af-4b66-aa34-02a058a7dd64"
-					(reference "TP10")
+					(reference "TP8")
 					(unit 1)
 				)
 			)
@@ -8516,7 +8516,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "15e57ab9-9b76-4791-a315-c0981a7aaa11")
-		(property "Reference" "TP16"
+		(property "Reference" "TP14"
 			(at 134.366 106.68 90)
 			(hide yes)
 			(show_name no)
@@ -8576,7 +8576,7 @@
 		(instances
 			(project "PCB_Sensor AetherSwissKite"
 				(path "/38ce9290-46ce-40d4-92e9-66170b9ea568/84c3bfc4-d0af-4b66-aa34-02a058a7dd64"
-					(reference "TP16")
+					(reference "TP14")
 					(unit 1)
 				)
 			)
@@ -9079,7 +9079,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "25573887-fbba-4a88-960d-87988e9c3f97")
-		(property "Reference" "TP15"
+		(property "Reference" "TP13"
 			(at 129.286 96.52 90)
 			(hide yes)
 			(show_name no)
@@ -9139,7 +9139,7 @@
 		(instances
 			(project "PCB_Sensor AetherSwissKite"
 				(path "/38ce9290-46ce-40d4-92e9-66170b9ea568/84c3bfc4-d0af-4b66-aa34-02a058a7dd64"
-					(reference "TP15")
+					(reference "TP13")
 					(unit 1)
 				)
 			)
@@ -10623,7 +10623,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "554fa280-82ab-47e5-9c90-915cae1a1606")
-		(property "Reference" "TP14"
+		(property "Reference" "TP12"
 			(at 129.286 93.98 90)
 			(hide yes)
 			(show_name no)
@@ -10683,7 +10683,7 @@
 		(instances
 			(project "PCB_Sensor AetherSwissKite"
 				(path "/38ce9290-46ce-40d4-92e9-66170b9ea568/84c3bfc4-d0af-4b66-aa34-02a058a7dd64"
-					(reference "TP14")
+					(reference "TP12")
 					(unit 1)
 				)
 			)
@@ -11097,7 +11097,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5e4670f3-8eb1-4af9-98a5-179ee7a4465e")
-		(property "Reference" "TP7"
+		(property "Reference" "TP5"
 			(at 37.084 112.522 0)
 			(hide yes)
 			(show_name no)
@@ -11159,7 +11159,7 @@
 		(instances
 			(project "PCB_Sensor AetherSwissKite"
 				(path "/38ce9290-46ce-40d4-92e9-66170b9ea568/84c3bfc4-d0af-4b66-aa34-02a058a7dd64"
-					(reference "TP7")
+					(reference "TP5")
 					(unit 1)
 				)
 			)
@@ -11937,7 +11937,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7ec5088e-dd00-4ae5-80a7-3e505c942240")
-		(property "Reference" "TP8"
+		(property "Reference" "TP6"
 			(at 43.688 112.522 0)
 			(hide yes)
 			(show_name no)
@@ -11999,7 +11999,7 @@
 		(instances
 			(project "PCB_Sensor AetherSwissKite"
 				(path "/38ce9290-46ce-40d4-92e9-66170b9ea568/84c3bfc4-d0af-4b66-aa34-02a058a7dd64"
-					(reference "TP8")
+					(reference "TP6")
 					(unit 1)
 				)
 			)
@@ -12730,7 +12730,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a6b52ac6-af89-4fbe-9b85-1283cc145ec2")
-		(property "Reference" "TP12"
+		(property "Reference" "TP10"
 			(at 129.286 88.9 90)
 			(hide yes)
 			(show_name no)
@@ -12790,7 +12790,7 @@
 		(instances
 			(project "PCB_Sensor AetherSwissKite"
 				(path "/38ce9290-46ce-40d4-92e9-66170b9ea568/84c3bfc4-d0af-4b66-aa34-02a058a7dd64"
-					(reference "TP12")
+					(reference "TP10")
 					(unit 1)
 				)
 			)
@@ -12903,7 +12903,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "aa1e7438-4197-40cd-90a9-7774503c220c")
-		(property "Reference" "TP9"
+		(property "Reference" "TP7"
 			(at 49.784 112.522 0)
 			(hide yes)
 			(show_name no)
@@ -12965,7 +12965,7 @@
 		(instances
 			(project "PCB_Sensor AetherSwissKite"
 				(path "/38ce9290-46ce-40d4-92e9-66170b9ea568/84c3bfc4-d0af-4b66-aa34-02a058a7dd64"
-					(reference "TP9")
+					(reference "TP7")
 					(unit 1)
 				)
 			)
@@ -13928,7 +13928,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "cabff589-f265-4e9d-89c8-3be906d73980")
-		(property "Reference" "TP17"
+		(property "Reference" "TP15"
 			(at 134.366 109.22 90)
 			(hide yes)
 			(show_name no)
@@ -13988,7 +13988,7 @@
 		(instances
 			(project "PCB_Sensor AetherSwissKite"
 				(path "/38ce9290-46ce-40d4-92e9-66170b9ea568/84c3bfc4-d0af-4b66-aa34-02a058a7dd64"
-					(reference "TP17")
+					(reference "TP15")
 					(unit 1)
 				)
 			)
@@ -14404,7 +14404,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "74AHCT244"
+		(property "Value" "74ACT244"
 			(at 56.896 179.578 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14849,7 +14849,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fe6650ca-1add-4195-a3f4-4c09192b2002")
-		(property "Reference" "TP11"
+		(property "Reference" "TP9"
 			(at 70.104 104.14 90)
 			(hide yes)
 			(show_name no)
@@ -14909,7 +14909,7 @@
 		(instances
 			(project "PCB_Sensor AetherSwissKite"
 				(path "/38ce9290-46ce-40d4-92e9-66170b9ea568/84c3bfc4-d0af-4b66-aa34-02a058a7dd64"
-					(reference "TP11")
+					(reference "TP9")
 					(unit 1)
 				)
 			)

@@ -959,7 +959,7 @@
         "uuid": "38ce9290-46ce-40d4-92e9-66170b9ea568"
       }
     ],
-    "used_designators": "#PWR1-105,J1-21,CANH_brut1,IC1,C1-25,Switch1,CANH_filt1,CANL_brut1,F1-2,CANL_filter1,L1,R1-58,#FLG1-7,Shield1,U1-8,12V1,5V_Nfilt1,TP5V_filt1-2,D1-28,FL1,Q1-3,SW1-4,TP1-25,H1-4,JP1-7,TP3V1",
+    "used_designators": "#PWR1-105,J1-21,CANH_brut1,IC1,C1-25,CANH_filt1,Switch1,F1-2,CANL_brut1,CANL_filter1,L1,R1-58,#FLG1-7,Shield1,U1-8,12V1,5V_Nfilt1,TP5V_filt1-2,D1-28,FL1,Q1-3,SW1-4,TP1-25,H1-4,JP1-7,TP3V1",
     "variants": []
   },
   "sheets": [
