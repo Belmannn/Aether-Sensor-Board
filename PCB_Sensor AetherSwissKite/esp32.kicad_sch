@@ -8291,7 +8291,7 @@
 				)
 			)
 		)
-		(property "Value" "GPIO39"
+		(property "Value" "IO39"
 			(at 125.222 88.9 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8527,7 +8527,7 @@
 				)
 			)
 		)
-		(property "Value" "GPIO47(DIP2)"
+		(property "Value" "IO47(DIP2)"
 			(at 133.35 104.14 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9090,7 +9090,7 @@
 				)
 			)
 		)
-		(property "Value" "GPIO41"
+		(property "Value" "IO41"
 			(at 125.222 93.98 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10634,7 +10634,7 @@
 				)
 			)
 		)
-		(property "Value" "GPIO40"
+		(property "Value" "IO40"
 			(at 125.222 91.44 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12741,7 +12741,7 @@
 				)
 			)
 		)
-		(property "Value" "GPIO38"
+		(property "Value" "IO38"
 			(at 125.222 86.36 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13939,7 +13939,7 @@
 				)
 			)
 		)
-		(property "Value" "GPIO48(DIP3)"
+		(property "Value" "IO48(DIP3)"
 			(at 133.35 106.68 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14860,7 +14860,7 @@
 				)
 			)
 		)
-		(property "Value" "GPIO16(DIP1)"
+		(property "Value" "IO16(DIP1)"
 			(at 71.374 106.68 90)
 			(show_name no)
 			(do_not_autoplace no)

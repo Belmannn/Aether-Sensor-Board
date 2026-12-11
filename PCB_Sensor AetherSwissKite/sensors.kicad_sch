@@ -4168,7 +4168,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Sensor4"
+		(property "Value" "Sensor5"
 			(at 125.984 30.226 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4341,7 +4341,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Sensor1"
+		(property "Value" "Sensor2"
 			(at 26.924 30.226 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5791,7 +5791,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Sensor2"
+		(property "Value" "Sensor1"
 			(at 26.924 84.836 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8669,7 +8669,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Sensor5"
+		(property "Value" "Sensor4"
 			(at 125.984 86.106 0)
 			(show_name no)
 			(do_not_autoplace no)
