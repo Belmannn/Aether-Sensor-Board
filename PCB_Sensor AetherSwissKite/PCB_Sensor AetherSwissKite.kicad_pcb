@@ -90,7 +90,7 @@
 		(capping no)
 		(filling no)
 		(pcbplotparams
-			(layerselection 0x00000000_00000000_55555555_5755f5ff)
+			(layerselection 0x00000000_00000000_55555555_5755d5ff)
 			(plot_on_all_layers_selection 0x00000000_00000000_00000000_00000000)
 			(disableapertmacros no)
 			(usegerberextensions no)
@@ -118,12 +118,12 @@
 			(hidednponfab no)
 			(sketchdnponfab yes)
 			(crossoutdnponfab yes)
-			(subtractmaskfromsilk no)
+			(subtractmaskfromsilk yes)
 			(outputformat 1)
 			(mirror no)
-			(drillshape 1)
+			(drillshape 0)
 			(scaleselection 1)
-			(outputdirectory "")
+			(outputdirectory "gerber/")
 		)
 	)
 	(footprint "LDL1117S33R:SOT230P700X180-4N"
@@ -9504,7 +9504,7 @@
 			(at -7.865 14.5 0)
 			(unlocked yes)
 			(layer "F.SilkS")
-			(uuid "5c161625-f976-4de4-9e61-ae581ab6cd8e")
+			(uuid "b381b41a-0146-48f0-ab73-685e8458b51b")
 			(effects
 				(font
 					(size 1 1)
@@ -9516,7 +9516,7 @@
 			(at 0 14.6 90)
 			(unlocked yes)
 			(layer "F.Fab")
-			(uuid "7b360f50-a2f8-431b-a22a-cc040c1d75fd")
+			(uuid "bb395053-cd57-4b2b-b721-e60215578a0a")
 			(effects
 				(font
 					(size 1 1)
@@ -9529,7 +9529,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "01cdedac-8c33-4964-91dc-7531f915351b")
+			(uuid "92e183f0-9a4f-4a10-bc37-485750db6d64")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -9542,7 +9542,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e6e3d9e8-0f7c-43b7-bdd5-f01a7402ddcf")
+			(uuid "eefb778e-07e3-4961-a1cc-3c5df65e9165")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10228,7 +10228,7 @@
 		(pad "41" thru_hole circle
 			(at -2.9 1.76 180)
 			(size 0.6 0.6)
-			(drill 0.2)
+			(drill 0.3)
 			(property pad_prop_heatsink)
 			(layers "*.Cu" "F.Mask")
 			(remove_unused_layers no)
@@ -10241,7 +10241,7 @@
 		(pad "41" thru_hole circle
 			(at -2.9 3.16 90)
 			(size 0.6 0.6)
-			(drill 0.2)
+			(drill 0.3)
 			(property pad_prop_heatsink)
 			(layers "*.Cu" "F.Mask")
 			(remove_unused_layers no)
@@ -10254,7 +10254,7 @@
 		(pad "41" thru_hole circle
 			(at -2.2 1.06 90)
 			(size 0.6 0.6)
-			(drill 0.2)
+			(drill 0.3)
 			(property pad_prop_heatsink)
 			(layers "*.Cu" "F.Mask")
 			(remove_unused_layers no)
@@ -10267,7 +10267,7 @@
 		(pad "41" thru_hole circle
 			(at -2.2 2.46 90)
 			(size 0.6 0.6)
-			(drill 0.2)
+			(drill 0.3)
 			(property pad_prop_heatsink)
 			(layers "*.Cu" "F.Mask")
 			(remove_unused_layers no)
@@ -10280,7 +10280,7 @@
 		(pad "41" thru_hole circle
 			(at -2.2 3.86 90)
 			(size 0.6 0.6)
-			(drill 0.2)
+			(drill 0.3)
 			(property pad_prop_heatsink)
 			(layers "*.Cu" "F.Mask")
 			(remove_unused_layers no)
@@ -10293,7 +10293,7 @@
 		(pad "41" thru_hole circle
 			(at -1.5 1.76 90)
 			(size 0.6 0.6)
-			(drill 0.2)
+			(drill 0.3)
 			(property pad_prop_heatsink)
 			(layers "*.Cu" "F.Mask")
 			(remove_unused_layers no)
@@ -10317,7 +10317,7 @@
 		(pad "41" thru_hole circle
 			(at -1.5 3.16 90)
 			(size 0.6 0.6)
-			(drill 0.2)
+			(drill 0.3)
 			(property pad_prop_heatsink)
 			(layers "*.Cu" "F.Mask")
 			(remove_unused_layers no)
@@ -10330,7 +10330,7 @@
 		(pad "41" thru_hole circle
 			(at -0.8 1.06 90)
 			(size 0.6 0.6)
-			(drill 0.2)
+			(drill 0.3)
 			(property pad_prop_heatsink)
 			(layers "*.Cu" "F.Mask")
 			(remove_unused_layers no)
@@ -10343,7 +10343,7 @@
 		(pad "41" thru_hole circle
 			(at -0.8 2.46 90)
 			(size 0.6 0.6)
-			(drill 0.2)
+			(drill 0.3)
 			(property pad_prop_heatsink)
 			(layers "*.Cu" "F.Mask")
 			(remove_unused_layers no)
@@ -10356,7 +10356,7 @@
 		(pad "41" thru_hole circle
 			(at -0.8 3.86 90)
 			(size 0.6 0.6)
-			(drill 0.2)
+			(drill 0.3)
 			(property pad_prop_heatsink)
 			(layers "*.Cu" "F.Mask")
 			(remove_unused_layers no)
@@ -10369,7 +10369,7 @@
 		(pad "41" thru_hole circle
 			(at -0.1 1.76 90)
 			(size 0.6 0.6)
-			(drill 0.2)
+			(drill 0.3)
 			(property pad_prop_heatsink)
 			(layers "*.Cu" "F.Mask")
 			(remove_unused_layers no)
@@ -10382,7 +10382,7 @@
 		(pad "41" thru_hole circle
 			(at -0.1 3.16 90)
 			(size 0.6 0.6)
-			(drill 0.2)
+			(drill 0.3)
 			(property pad_prop_heatsink)
 			(layers "*.Cu" "F.Mask")
 			(remove_unused_layers no)
@@ -15505,7 +15505,7 @@
 			(at 0 1.998 0)
 			(layer "B.SilkS")
 			(hide yes)
-			(uuid "d31ea8f1-7eda-43d9-8981-aa2952c73296")
+			(uuid "d93e2ae6-6f12-4227-80db-42739d073453")
 			(effects
 				(font
 					(size 1 1)
@@ -15515,9 +15515,9 @@
 			)
 		)
 		(property "Value" "SCL1"
-			(at 0 2.5 0)
+			(at 0.5 2 0)
 			(layer "B.SilkS")
-			(uuid "5dcbb40c-8db5-4731-b45d-10d6bf7b3e32")
+			(uuid "0608bc31-fff0-4063-9211-5767ff5ac29b")
 			(effects
 				(font
 					(size 1 1)
@@ -15531,7 +15531,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "b8df65ab-87bf-4c7c-b1e4-1916ca1ba1b0")
+			(uuid "e6e175f7-0861-476b-bccb-baae0f292e5f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15545,7 +15545,7 @@
 			(unlocked yes)
 			(layer "B.Fab")
 			(hide yes)
-			(uuid "6b748ae5-8e45-42d8-9c4c-591fa3751db7")
+			(uuid "8c9f6b11-1b1d-433a-8924-9f91dffae30a")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -31401,14 +31401,6 @@
 		(uuid "8a888f2d-f342-4290-b67b-e9a61ab20daf")
 	)
 	(via
-		(at 125.5 113)
-		(size 0.6)
-		(drill 0.3)
-		(layers "F.Cu" "B.Cu")
-		(net "GND")
-		(uuid "8bb1a240-5813-4172-8f42-edebadfca662")
-	)
-	(via
 		(at 118.778535 98.473524)
 		(size 0.6)
 		(drill 0.3)
@@ -32231,14 +32223,6 @@
 		(layer "B.Cu")
 		(net "GND")
 		(uuid "d7cea95b-0aa8-4a73-95b6-9d87d2557bbe")
-	)
-	(segment
-		(start 126.06 90.335)
-		(end 125.96 90.335)
-		(width 0.25)
-		(layer "B.Cu")
-		(net "GND")
-		(uuid "d88ce7b0-f0d8-4045-8550-9f956b01c406")
 	)
 	(segment
 		(start 120 103.925)
@@ -34519,14 +34503,6 @@
 		(layers "F.Cu" "B.Cu")
 		(net "CAN_STBY")
 		(uuid "61dfcad3-4221-4256-b825-579ad7bb9861")
-	)
-	(via
-		(at 133.928325 90.664999)
-		(size 0.6)
-		(drill 0.3)
-		(layers "F.Cu" "B.Cu")
-		(net "CAN_STBY")
-		(uuid "8864a38c-4c78-498e-88c6-2f15f119558c")
 	)
 	(via
 		(at 135.5 93.5)
